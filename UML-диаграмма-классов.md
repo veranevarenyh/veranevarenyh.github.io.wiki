@@ -1,1 +1,1 @@
-![рпеа](https://vk.com/im?sel=250447764&z=photo250447764_456245505%2Fmail287492)
+![рпеа](file:///C:/Users/%D0%92%D0%B5%D1%80%D0%B0/Desktop/YPryrNZyCBI.jpg)
