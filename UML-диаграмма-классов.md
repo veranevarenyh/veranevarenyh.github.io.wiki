@@ -1,1 +1,1 @@
-![рпеа](file:///C:/Users/%D0%92%D0%B5%D1%80%D0%B0/Desktop/YPryrNZyCBI.jpg)
+![рпеа   ](file:///C:/Users/%D0%92%D0%B5%D1%80%D0%B0/Desktop/YPryrNZyCBI.jpg)
