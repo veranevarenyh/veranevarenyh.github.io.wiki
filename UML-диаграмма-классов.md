@@ -1,1 +1,1 @@
-<img scr='https://vk.com/im?sel=250447764&z=photo250447764_456245505%2Fmail287492'>
+![](https://vk.com/im?sel=250447764&z=photo250447764_456245505%2Fmail287492)
